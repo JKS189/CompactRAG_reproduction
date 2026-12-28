@@ -1,0 +1,841 @@
+iter-2 musique
+
+model: llama8b
+total: 250
+success: 249
+fail: 1
+right: 75
+acc: 30.12%
+*******llama8b****2wiki***iter-gen2**********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 127
+    acc: 50.8
+    
+*******llama8b****hotpotqa***iter-gen2**********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 129
+    acc: 51.6
+    
+*******llama8b****musique***iter-gen5**********
+
+    model: llama8b
+    total: 250
+    success: 246
+    fail: 4
+    right: 74
+    acc: 30.081300813008134
+    
+*******llama3b****2wiki**corpusfrom:llama8b*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 245
+    fail: 5
+    right: 86
+    acc: 35.10204081632653
+    
+*******llama3b****2wiki**corpusfrom:gpt-4*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 104
+    acc: 41.6
+    
+*******llama3b****2wiki***iter-gen2**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 99
+    acc: 39.6
+    
+*******llama1b****2wiki**corpusfrom:gpt-4*QA**top5********
+
+    model: llama1b
+    total: 250
+    success: 250
+    fail: 0
+    right: 23
+    acc: 9.2
+    
+*******llama1b****2wiki***iter-gen2**********
+
+    model: llama1b
+    total: 250
+    success: 250
+    fail: 0
+    right: 48
+    acc: 19.2
+    
+*******gemma4b****2wiki**corpusfrom:gpt-4*QA**top5********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 105
+    acc: 42.0
+    
+*******gemma4b****2wiki***iter-gen2**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 113
+    acc: 45.2
+    
+*******gemma4b****2wiki***iter-gen5**********
+
+    model: gemma4b
+    total: 250
+    success: 248
+    fail: 2
+    right: 112
+    acc: 45.16129032258064
+    
+*******gemma2b****2wiki***iter-gen5**********
+
+    model: gemma2b
+    total: 250
+    success: 250
+    fail: 0
+    right: 93
+    acc: 37.2
+    
+*******gemma2b****2wiki**corpusfrom:gpt-4*QA**top5********
+
+    model: gemma2b
+    total: 250
+    success: 250
+    fail: 0
+    right: 79
+    acc: 31.6
+
+*******gemma2b****2wiki**selfask***********
+done! acc=22.08%
+
+
+*******gemma4b****2wiki***selfask**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 80
+    acc: 32.0
+    
+*******llama3b****2wiki***iter-gen2**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 71
+    acc: 28.4
+    
+*******llama3b****2wiki**corpusfrom:gpt-4*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 99
+    acc: 39.6
+    
+*******llama3b****2wiki***iter-gen4**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 72
+    acc: 28.799999999999997
+    
+*******llama3b****2wiki**corpusfrom:qwen3-32b*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 91
+    acc: 36.4
+    
+*******llama3b****2wiki**corpusfrom:llama8b*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 85
+    acc: 34.0
+    
+    
+***ablation****llama3b****2wiki**corpusfrom:gpt-4*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 80
+    acc: 32.0
+    
+***ablation****llama3b****2wiki**corpusfrom:gpt-4*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 78
+    acc: 31.2
+    
+*******llama3b****hotpotqa**corpusfrom:qwen3-32b*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 82
+    acc: 32.800000000000004
+    
+*******llama3b****hotpotqa**corpusfrom:llama8b*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 81
+    acc: 32.4
+    
+*******llama3b****musique**corpusfrom:qwen3-32b*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 41
+    acc: 16.400000000000002
+    
+*******llama3b****musique**corpusfrom:llama8b*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 35
+    acc: 14.000000000000002
+    
+*******llama3b****2wiki***selfask**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 28
+    acc: 11.200000000000001
+    
+*******llama3b****hotpotqa***selfask**********
+
+    model: llama3b
+    total: 250
+    success: 247
+    fail: 3
+    right: 41
+    acc: 16.599190283400812
+    
+*******llama3b****musique***selfask**********
+
+    model: llama3b
+    total: 250
+    success: 248
+    fail: 2
+    right: 18
+    acc: 7.258064516129033
+    
+*******llama3b****2wiki***ircot**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 60
+    acc: 24.0
+    
+*******llama3b****hotpotqa***ircot**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 12
+    acc: 4.8
+    
+*******llama3b****hotpotqa***iter-gen2**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 116
+    acc: 46.400000000000006
+    
+*******llama3b****hotpotqa***iter-gen4**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 115
+    acc: 46.0
+    
+*******llama3b****musique***iter-gen2**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 57
+    acc: 22.8
+    
+*******llama3b****musique***iter-gen4**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 60
+    acc: 24.0
+    
+*******llama3b****hotpotqa***ircot**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 95
+    acc: 38.0
+    
+*******llama3b****musique***ircot**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 44
+    acc: 17.599999999999998
+    
+*******llama3b****2wiki***ircot**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 87
+    acc: 34.8
+    
+*******llama3b****2wiki***ircot**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 87
+    acc: 34.8
+    
+*******llama3b****hotpotqa***iter-gen2**********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 116
+    acc: 46.400000000000006
+    
+*******llama3b****2wiki**corpusfrom:qwen3-32b*QA**top5********
+
+    model: llama3b
+    total: 250
+    success: 250
+    fail: 0
+    right: 85
+    acc: 34.0
+    
+*******gemma4b****2wiki**corpusfrom:qwen3-32b*QA**top5********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 111
+    acc: 44.4
+    
+*******gemma4b****2wiki**corpusfrom:llama8b*QA**top5********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 82
+    acc: 32.800000000000004
+    
+*******gemma4b****2wiki***ircot**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 94
+    acc: 37.6
+    
+*******gemma4b****2wiki***iter-gen2**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 100
+    acc: 40.0
+    
+*******gemma4b****2wiki***iter-gen4**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 102
+    acc: 40.8
+    
+*******gemma4b****2wiki***selfask**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 80
+    acc: 32.0
+    
+*******gemma4b****hotpotqa**corpusfrom:qwen3-32b*QA**top5********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 99
+    acc: 39.6
+    
+*******gemma4b****hotpotqa**corpusfrom:llama8b*QA**top5********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 79
+    acc: 31.6
+    
+*******gemma4b****hotpotqa***ircot**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 109
+    acc: 43.6
+    
+*******gemma4b****hotpotqa***iter-gen2**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 110
+    acc: 44.0
+    
+*******gemma4b****hotpotqa***iter-gen4**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 120
+    acc: 48.0
+    
+*******gemma4b****hotpotqa***selfask**********
+
+    model: gemma4b
+    total: 250
+    success: 249
+    fail: 1
+    right: 59
+    acc: 23.694779116465863
+    
+*******gemma4b****musique**corpusfrom:qwen3-32b*QA**top5********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 48
+    acc: 19.2
+    
+*******gemma4b****musique**corpusfrom:llama8b*QA**top5********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 34
+    acc: 13.600000000000001
+    
+*******gemma4b****musique***ircot**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 46
+    acc: 18.4
+    
+*******gemma4b****musique***iter-gen2**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 53
+    acc: 21.2
+    
+*******gemma4b****musique***iter-gen4**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 56
+    acc: 22.400000000000002
+    
+*******gemma4b****musique***selfask**********
+
+    model: gemma4b
+    total: 250
+    success: 250
+    fail: 0
+    right: 5
+    acc: 2.0
+    
+*******llama8b****2wiki**corpusfrom:qwen3-32b*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 101
+    acc: 40.400000000000006
+    
+*******llama8b****2wiki**corpusfrom:llama8b*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 85
+    acc: 34.0
+    
+*******llama8b****2wiki***ircot**********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 107
+    acc: 42.8
+    
+*******llama8b****2wiki***iter-gen4**********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 127
+    acc: 50.8
+    
+*******llama8b****2wiki***selfask**********
+
+    model: llama8b
+    total: 250
+    success: 249
+    fail: 1
+    right: 69
+    acc: 27.710843373493976
+    
+*******llama8b****hotpotqa**corpusfrom:qwen3-32b*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 105
+    acc: 42.0
+    
+*******llama8b****hotpotqa**corpusfrom:llama8b*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 96
+    acc: 38.4
+    
+*******llama8b****hotpotqa***ircot**********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 107
+    acc: 42.8
+    
+*******llama8b****hotpotqa***iter-gen4**********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 125
+    acc: 50.0
+    
+*******llama8b****hotpotqa***selfask**********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 19
+    acc: 7.6
+    
+*******llama8b****musique**corpusfrom:qwen3-32b*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 56
+    acc: 22.400000000000002
+    
+*******llama8b****musique**corpusfrom:llama8b*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 40
+    acc: 16.0
+    
+*******llama8b****musique***ircot**********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 53
+    acc: 21.2
+    
+*******llama8b****musique***iter-gen4**********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 71
+    acc: 28.4
+    
+*******llama8b****hotpotqa**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 104
+    acc: 41.6
+    
+*******llama8b****musique**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 40
+    acc: 16.0
+    
+*******llama8b****2wiki**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 90
+    acc: 36.0
+    
+*******llama8b****2wiki**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 88
+    acc: 35.199999999999996
+    
+*******llama8b****2wiki**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 95
+    acc: 38.0
+    
+*******llama8b****2wiki**corpusfrom:test*QA**top3********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 98
+    acc: 39.2
+    
+*******llama8b****2wiki**corpusfrom:test*QA**top3********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 92
+    acc: 36.8
+    
+*******llama8b****2wiki**corpusfrom:test*QA**top3********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 101
+    acc: 40.400000000000006
+    
+*******llama8b****2wiki**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 100
+    acc: 40.0
+    
+*******llama8b****hotpotqa**corpusfrom:test*QA**top3********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 95
+    acc: 38.0
+    
+*******llama8b****hotpotqa**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 103
+    acc: 41.199999999999996
+    
+*******llama8b****musique**corpusfrom:test*QA**top3********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 42
+    acc: 16.8
+    
+*******llama8b****musique**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 46
+    acc: 18.4
+    
+*******llama8b****musique***selfask**********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 1
+    acc: 0.4
+    
+***ablation****llama8b****musique**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 39
+    acc: 15.6
+    
+***ablation****llama8b****musique**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 249
+    fail: 1
+    right: 26
+    acc: 10.441767068273093
+    
+***ablation****llama8b****2wiki**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 90
+    acc: 36.0
+    
+***ablation****llama8b****2wiki**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 82
+    acc: 32.800000000000004
+    
+***ablation****llama8b****hotpotqa**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 229
+    fail: 21
+    right: 92
+    acc: 44.54148471615721
+    
+***ablation****llama8b****hotpotqa**corpusfrom:test*QA**top5********
+
+    model: llama8b
+    total: 250
+    success: 250
+    fail: 0
+    right: 89
+    acc: 35.6
+    
